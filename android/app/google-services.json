@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "384300929228",
+    "project_id": "myecurrency-app",
+    "storage_bucket": "myecurrency-app.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:384300929228:android:09fa3cb4cd3e89eb687269",
+        "android_client_info": {
+          "package_name": "com.myecurrency"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA7OpHyjh8bVg1fDw0InxUxt3audM7teOY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
