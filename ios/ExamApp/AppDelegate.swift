@@ -29,12 +29,12 @@ class AppDelegate: UIResponder, UIApplicationDelegate {
     window = UIWindow(frame: UIScreen.main.bounds)
 
     // factory.startReactNative(
-    //   withModuleName: "Myecurrency",
+    //   withModuleName: "ExamApp",
     //   in: window,
     //   launchOptions: launchOptions
     // )
 
-     let rootView = reactNativeFactory!.rootViewFactory.view(withModuleName: "Myecurrency")
+     let rootView = reactNativeFactory!.rootViewFactory.view(withModuleName: "ExamApp")
     
      let reactViewController = UIViewController()
      reactViewController.view = rootView

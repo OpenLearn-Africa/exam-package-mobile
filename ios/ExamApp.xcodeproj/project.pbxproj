@@ -24,23 +24,23 @@
 /* End PBXBuildFile section */
 
 /* Begin PBXFileReference section */
-		13B07F961A680F5B00A75B9A /* Myecurrency.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Myecurrency.app; sourceTree = BUILT_PRODUCTS_DIR; };
-		13B07FB51A68108700A75B9A /* Images.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; name = Images.xcassets; path = Myecurrency/Images.xcassets; sourceTree = "<group>"; };
-		13B07FB61A68108700A75B9A /* Info.plist */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text.plist.xml; name = Info.plist; path = Myecurrency/Info.plist; sourceTree = "<group>"; };
-		13B07FB81A68108700A75B9A /* PrivacyInfo.xcprivacy */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text.plist.xml; name = PrivacyInfo.xcprivacy; path = Myecurrency/PrivacyInfo.xcprivacy; sourceTree = "<group>"; };
+		13B07F961A680F5B00A75B9A /* ExamApp.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "ExamApp.app"; sourceTree = BUILT_PRODUCTS_DIR; };
+		13B07FB51A68108700A75B9A /* Images.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; name = Images.xcassets; path = "ExamApp/Images.xcassets"; sourceTree = "<group>"; };
+		13B07FB61A68108700A75B9A /* Info.plist */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text.plist.xml; name = Info.plist; path = "ExamApp/Info.plist"; sourceTree = "<group>"; };
+		13B07FB81A68108700A75B9A /* PrivacyInfo.xcprivacy */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text.plist.xml; name = PrivacyInfo.xcprivacy; path = ExamApp/PrivacyInfo.xcprivacy; sourceTree = "<group>"; };
 		3B07FC6F6461412AA67020DC /* Sora-Medium.ttf */ = {isa = PBXFileReference; explicitFileType = undefined; fileEncoding = 9; includeInIndex = 0; lastKnownFileType = unknown; name = "Sora-Medium.ttf"; path = "../src/assets/fonts/Sora/Sora-Medium.ttf"; sourceTree = "<group>"; };
 		4FAF79ACF37048EB93E48438 /* Sora-Light.ttf */ = {isa = PBXFileReference; explicitFileType = undefined; fileEncoding = 9; includeInIndex = 0; lastKnownFileType = unknown; name = "Sora-Light.ttf"; path = "../src/assets/fonts/Sora/Sora-Light.ttf"; sourceTree = "<group>"; };
-		6E978FFC2E319A5B00697284 /* Myecurrency.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; name = Myecurrency.entitlements; path = Myecurrency/Myecurrency.entitlements; sourceTree = "<group>"; };
+		6E978FFC2E319A5B00697284 /* ExamApp.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; name = ExamApp.entitlements; path = ExamApp/ExamApp.entitlements; sourceTree = "<group>"; };
 		6E9B7BFF2E342CB200557DA5 /* GoogleService-Info.plist */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text.plist.xml; path = "GoogleService-Info.plist"; sourceTree = "<group>"; };
-		761780EC2CA45674006654EE /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = AppDelegate.swift; path = Myecurrency/AppDelegate.swift; sourceTree = "<group>"; };
+		761780EC2CA45674006654EE /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = AppDelegate.swift; path = ExamApp/AppDelegate.swift; sourceTree = "<group>"; };
 		7AF58E8971A54437A400AD05 /* Sora-SemiBold.ttf */ = {isa = PBXFileReference; explicitFileType = undefined; fileEncoding = 9; includeInIndex = 0; lastKnownFileType = unknown; name = "Sora-SemiBold.ttf"; path = "../src/assets/fonts/Sora/Sora-SemiBold.ttf"; sourceTree = "<group>"; };
-		81AB9BB72411601600AC10FF /* LaunchScreen.storyboard */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = file.storyboard; name = LaunchScreen.storyboard; path = Myecurrency/LaunchScreen.storyboard; sourceTree = "<group>"; };
+		81AB9BB72411601600AC10FF /* LaunchScreen.storyboard */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = file.storyboard; name = LaunchScreen.storyboard; path = "ExamApp/LaunchScreen.storyboard"; sourceTree = "<group>"; };
 		93EAA10FEAF0448B8F5AF4E5 /* Sora-Regular.ttf */ = {isa = PBXFileReference; explicitFileType = undefined; fileEncoding = 9; includeInIndex = 0; lastKnownFileType = unknown; name = "Sora-Regular.ttf"; path = "../src/assets/fonts/Sora/Sora-Regular.ttf"; sourceTree = "<group>"; };
 		AF5B5E7168E3416199B9425B /* Sora-Bold.ttf */ = {isa = PBXFileReference; explicitFileType = undefined; fileEncoding = 9; includeInIndex = 0; lastKnownFileType = unknown; name = "Sora-Bold.ttf"; path = "../src/assets/fonts/Sora/Sora-Bold.ttf"; sourceTree = "<group>"; };
-		B91F9474C19C8D646FC1E1E7 /* Pods-Myecurrency.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-Myecurrency.debug.xcconfig"; path = "Target Support Files/Pods-Myecurrency/Pods-Myecurrency.debug.xcconfig"; sourceTree = "<group>"; };
+		B91F9474C19C8D646FC1E1E7 /* Pods-ExamApp.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-ExamApp.debug.xcconfig"; path = "Target Support Files/Pods-ExamApp/Pods-ExamApp.debug.xcconfig"; sourceTree = "<group>"; };
 		B94C1C1EB79E57434DA98261 /* Pods_Myecurrency.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = Pods_Myecurrency.framework; sourceTree = BUILT_PRODUCTS_DIR; };
 		BA3E79FD0ABD48CD8BE8CF2E /* Sora-Thin.ttf */ = {isa = PBXFileReference; explicitFileType = undefined; fileEncoding = 9; includeInIndex = 0; lastKnownFileType = unknown; name = "Sora-Thin.ttf"; path = "../src/assets/fonts/Sora/Sora-Thin.ttf"; sourceTree = "<group>"; };
-		CF2693FA4C58FB95095979BD /* Pods-Myecurrency.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-Myecurrency.release.xcconfig"; path = "Target Support Files/Pods-Myecurrency/Pods-Myecurrency.release.xcconfig"; sourceTree = "<group>"; };
+		CF2693FA4C58FB95095979BD /* Pods-ExamApp.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-ExamApp.release.xcconfig"; path = "Target Support Files/Pods-ExamApp/Pods-ExamApp.release.xcconfig"; sourceTree = "<group>"; };
 		E812F400629E432A9814EACC /* Sora-ExtraBold.ttf */ = {isa = PBXFileReference; explicitFileType = undefined; fileEncoding = 9; includeInIndex = 0; lastKnownFileType = unknown; name = "Sora-ExtraBold.ttf"; path = "../src/assets/fonts/Sora/Sora-ExtraBold.ttf"; sourceTree = "<group>"; };
 		ED297162215061F000B7C4FE /* JavaScriptCore.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = JavaScriptCore.framework; path = System/Library/Frameworks/JavaScriptCore.framework; sourceTree = SDKROOT; };
 		EE3950AE25944D088EB2FA90 /* Sora-ExtraLight.ttf */ = {isa = PBXFileReference; explicitFileType = undefined; fileEncoding = 9; includeInIndex = 0; lastKnownFileType = unknown; name = "Sora-ExtraLight.ttf"; path = "../src/assets/fonts/Sora/Sora-ExtraLight.ttf"; sourceTree = "<group>"; };
@@ -58,17 +58,17 @@
 /* End PBXFrameworksBuildPhase section */
 
 /* Begin PBXGroup section */
-		13B07FAE1A68108700A75B9A /* Myecurrency */ = {
+		13B07FAE1A68108700A75B9A /* ExamApp */ = {
 			isa = PBXGroup;
 			children = (
-				6E978FFC2E319A5B00697284 /* Myecurrency.entitlements */,
+				6E978FFC2E319A5B00697284 /* ExamApp.entitlements */,
 				13B07FB51A68108700A75B9A /* Images.xcassets */,
 				761780EC2CA45674006654EE /* AppDelegate.swift */,
 				13B07FB61A68108700A75B9A /* Info.plist */,
 				81AB9BB72411601600AC10FF /* LaunchScreen.storyboard */,
 				13B07FB81A68108700A75B9A /* PrivacyInfo.xcprivacy */,
 			);
-			name = Myecurrency;
+			name = "ExamApp";
 			sourceTree = "<group>";
 		};
 		2D16E6871FA4F8E400B85C8A /* Frameworks */ = {
@@ -91,7 +91,7 @@
 			isa = PBXGroup;
 			children = (
 				6E9B7BFF2E342CB200557DA5 /* GoogleService-Info.plist */,
-				13B07FAE1A68108700A75B9A /* Myecurrency */,
+				13B07FAE1A68108700A75B9A /* ExamApp */,
 				832341AE1AAA6A7D00B99B32 /* Libraries */,
 				83CBBA001A601CBA00E9B192 /* Products */,
 				2D16E6871FA4F8E400B85C8A /* Frameworks */,
@@ -106,7 +106,7 @@
 		83CBBA001A601CBA00E9B192 /* Products */ = {
 			isa = PBXGroup;
 			children = (
-				13B07F961A680F5B00A75B9A /* Myecurrency.app */,
+				13B07F961A680F5B00A75B9A /* ExamApp.app */,
 			);
 			name = Products;
 			sourceTree = "<group>";
@@ -129,8 +129,8 @@
 		BBD78D7AC51CEA395F1C20DB /* Pods */ = {
 			isa = PBXGroup;
 			children = (
-				B91F9474C19C8D646FC1E1E7 /* Pods-Myecurrency.debug.xcconfig */,
-				CF2693FA4C58FB95095979BD /* Pods-Myecurrency.release.xcconfig */,
+				B91F9474C19C8D646FC1E1E7 /* Pods-ExamApp.debug.xcconfig */,
+				CF2693FA4C58FB95095979BD /* Pods-ExamApp.release.xcconfig */,
 			);
 			path = Pods;
 			sourceTree = "<group>";
@@ -138,9 +138,9 @@
 /* End PBXGroup section */
 
 /* Begin PBXNativeTarget section */
-		13B07F861A680F5B00A75B9A /* Myecurrency */ = {
+		13B07F861A680F5B00A75B9A /* ExamApp */ = {
 			isa = PBXNativeTarget;
-			buildConfigurationList = 13B07F931A680F5B00A75B9A /* Build configuration list for PBXNativeTarget "Myecurrency" */;
+			buildConfigurationList = 13B07F931A680F5B00A75B9A /* Build configuration list for PBXNativeTarget "ExamApp" */;
 			buildPhases = (
 				63CD672692D3B5FA42F7878F /* [CP] Check Pods Manifest.lock */,
 				13B07F871A680F5B00A75B9A /* Sources */,
@@ -155,9 +155,9 @@
 			);
 			dependencies = (
 			);
-			name = Myecurrency;
-			productName = Myecurrency;
-			productReference = 13B07F961A680F5B00A75B9A /* Myecurrency.app */;
+			name = "ExamApp";
+			productName = "ExamApp";
+			productReference = 13B07F961A680F5B00A75B9A /* ExamApp.app */;
 			productType = "com.apple.product-type.application";
 		};
 /* End PBXNativeTarget section */
@@ -173,7 +173,7 @@
 					};
 				};
 			};
-			buildConfigurationList = 83CBB9FA1A601CBA00E9B192 /* Build configuration list for PBXProject "Myecurrency" */;
+			buildConfigurationList = 83CBB9FA1A601CBA00E9B192 /* Build configuration list for PBXProject "ExamApp" */;
 			compatibilityVersion = "Xcode 12.0";
 			developmentRegion = en;
 			hasScannedForEncodings = 0;
@@ -186,7 +186,7 @@
 			projectDirPath = "";
 			projectRoot = "";
 			targets = (
-				13B07F861A680F5B00A75B9A /* Myecurrency */,
+				13B07F861A680F5B00A75B9A /* ExamApp */,
 			);
 		};
 /* End PBXProject section */
@@ -236,15 +236,15 @@
 			files = (
 			);
 			inputFileListPaths = (
-				"${PODS_ROOT}/Target Support Files/Pods-Myecurrency/Pods-Myecurrency-resources-${CONFIGURATION}-input-files.xcfilelist",
+				"${PODS_ROOT}/Target Support Files/Pods-ExamApp/Pods-ExamApp-resources-${CONFIGURATION}-input-files.xcfilelist",
 			);
 			name = "[CP] Copy Pods Resources";
 			outputFileListPaths = (
-				"${PODS_ROOT}/Target Support Files/Pods-Myecurrency/Pods-Myecurrency-resources-${CONFIGURATION}-output-files.xcfilelist",
+				"${PODS_ROOT}/Target Support Files/Pods-ExamApp/Pods-ExamApp-resources-${CONFIGURATION}-output-files.xcfilelist",
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 			shellPath = /bin/sh;
-			shellScript = "\"${PODS_ROOT}/Target Support Files/Pods-Myecurrency/Pods-Myecurrency-resources.sh\"\n";
+			shellScript = "\"${PODS_ROOT}/Target Support Files/Pods-ExamApp/Pods-ExamApp-resources.sh\"\n";
 			showEnvVarsInLog = 0;
 		};
 		1D54A93BB2053A91DDA3705F /* [CP-User] [RNFB] Core Configuration */ = {
@@ -275,7 +275,7 @@
 			outputFileListPaths = (
 			);
 			outputPaths = (
-				"$(DERIVED_FILE_DIR)/Pods-Myecurrency-checkManifestLockResult.txt",
+				"$(DERIVED_FILE_DIR)/Pods-ExamApp-checkManifestLockResult.txt",
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 			shellPath = /bin/sh;
@@ -288,15 +288,15 @@
 			files = (
 			);
 			inputFileListPaths = (
-				"${PODS_ROOT}/Target Support Files/Pods-Myecurrency/Pods-Myecurrency-frameworks-${CONFIGURATION}-input-files.xcfilelist",
+				"${PODS_ROOT}/Target Support Files/Pods-ExamApp/Pods-ExamApp-frameworks-${CONFIGURATION}-input-files.xcfilelist",
 			);
 			name = "[CP] Embed Pods Frameworks";
 			outputFileListPaths = (
-				"${PODS_ROOT}/Target Support Files/Pods-Myecurrency/Pods-Myecurrency-frameworks-${CONFIGURATION}-output-files.xcfilelist",
+				"${PODS_ROOT}/Target Support Files/Pods-ExamApp/Pods-ExamApp-frameworks-${CONFIGURATION}-output-files.xcfilelist",
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 			shellPath = /bin/sh;
-			shellScript = "\"${PODS_ROOT}/Target Support Files/Pods-Myecurrency/Pods-Myecurrency-frameworks.sh\"\n";
+			shellScript = "\"${PODS_ROOT}/Target Support Files/Pods-ExamApp/Pods-ExamApp-frameworks.sh\"\n";
 			showEnvVarsInLog = 0;
 		};
 /* End PBXShellScriptBuildPhase section */
@@ -315,16 +315,16 @@
 /* Begin XCBuildConfiguration section */
 		13B07F941A680F5B00A75B9A /* Debug */ = {
 			isa = XCBuildConfiguration;
-			baseConfigurationReference = B91F9474C19C8D646FC1E1E7 /* Pods-Myecurrency.debug.xcconfig */;
+			baseConfigurationReference = B91F9474C19C8D646FC1E1E7 /* Pods-ExamApp.debug.xcconfig */;
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				CLANG_ENABLE_MODULES = YES;
-				CODE_SIGN_ENTITLEMENTS = Myecurrency/Myecurrency.entitlements;
+				CODE_SIGN_ENTITLEMENTS = ExamApp/ExamApp.entitlements;
 				CURRENT_PROJECT_VERSION = 28;
 				DEVELOPMENT_TEAM = KZ8Q99RF59;
 				ENABLE_BITCODE = NO;
-				INFOPLIST_FILE = Myecurrency/Info.plist;
-				INFOPLIST_KEY_CFBundleDisplayName = "MY-EC NIGERIA";
+				INFOPLIST_FILE = "ExamApp/Info.plist";
+				INFOPLIST_KEY_CFBundleDisplayName = "ExamApp";
 				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.finance";
 				IPHONEOS_DEPLOYMENT_TARGET = 15.1;
 				LD_RUNPATH_SEARCH_PATHS = (
@@ -338,7 +338,7 @@
 					"-lc++",
 				);
 				PRODUCT_BUNDLE_IDENTIFIER = com.myecurrencyng;
-				PRODUCT_NAME = Myecurrency;
+				PRODUCT_NAME = "ExamApp";
 				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
 				SUPPORTS_MACCATALYST = NO;
 				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
@@ -350,17 +350,17 @@
 		};
 		13B07F951A680F5B00A75B9A /* Release */ = {
 			isa = XCBuildConfiguration;
-			baseConfigurationReference = CF2693FA4C58FB95095979BD /* Pods-Myecurrency.release.xcconfig */;
+			baseConfigurationReference = CF2693FA4C58FB95095979BD /* Pods-ExamApp.release.xcconfig */;
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				CLANG_ENABLE_MODULES = YES;
-				CODE_SIGN_ENTITLEMENTS = Myecurrency/Myecurrency.entitlements;
+				CODE_SIGN_ENTITLEMENTS = ExamApp/ExamApp.entitlements;
 				CODE_SIGN_IDENTITY = "Apple Development";
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 28;
 				DEVELOPMENT_TEAM = KZ8Q99RF59;
-				INFOPLIST_FILE = Myecurrency/Info.plist;
-				INFOPLIST_KEY_CFBundleDisplayName = "MY-EC NIGERIA";
+				INFOPLIST_FILE = "ExamApp/Info.plist";
+				INFOPLIST_KEY_CFBundleDisplayName = "ExamApp";
 				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.finance";
 				IPHONEOS_DEPLOYMENT_TARGET = 15.1;
 				LD_RUNPATH_SEARCH_PATHS = (
@@ -374,7 +374,7 @@
 					"-lc++",
 				);
 				PRODUCT_BUNDLE_IDENTIFIER = com.myecurrencyng;
-				PRODUCT_NAME = Myecurrency;
+				PRODUCT_NAME = "ExamApp";
 				PROVISIONING_PROFILE_SPECIFIER = "";
 				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
 				SUPPORTS_MACCATALYST = NO;
@@ -561,7 +561,7 @@
 /* End XCBuildConfiguration section */
 
 /* Begin XCConfigurationList section */
-		13B07F931A680F5B00A75B9A /* Build configuration list for PBXNativeTarget "Myecurrency" */ = {
+		13B07F931A680F5B00A75B9A /* Build configuration list for PBXNativeTarget "ExamApp" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
 				13B07F941A680F5B00A75B9A /* Debug */,
@@ -570,7 +570,7 @@
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
 		};
-		83CBB9FA1A601CBA00E9B192 /* Build configuration list for PBXProject "Myecurrency" */ = {
+		83CBB9FA1A601CBA00E9B192 /* Build configuration list for PBXProject "ExamApp" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
 				83CBBA201A601CBA00E9B192 /* Debug */,
